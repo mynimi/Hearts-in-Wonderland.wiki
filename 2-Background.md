@@ -23,7 +23,9 @@ body{
 }
 ```
 4. Speichern und der Hintergrund ist geändert.
+
 ---
+
 <a name="english"></a>[[Deutsche Version](#german)]
 
 ## Background
